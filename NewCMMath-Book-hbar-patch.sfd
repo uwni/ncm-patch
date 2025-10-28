@@ -1,0 +1,203 @@
+SplineFontDB: 3.2
+FontName: NewCMMathBookhbarpatch
+FullName: New Computer Modern Math Book hbar-patch
+FamilyName: New Computer Modern Math hbar-patch
+Weight: Book
+Copyright: (C) 2019-2021 Antonis Tsolomitis. \nThis work is released under the GUST Font License -- see http://tug.org/fonts/licenses/GUST-FONT-LICENSE.txt for details.\n\nModified by Uwni 2025: Added horizontal bar variant for U+210F
+Version: 7.0.4-hbar-patch
+ItalicAngle: 0
+UnderlinePosition: -240
+UnderlineWidth: 40
+Ascent: 806
+Descent: 194
+InvalidEm: 0
+LayerCount: 2
+Layer: 0 0 "Back" 1
+Layer: 1 0 "Fore" 0
+XUID: [1021 210 1223046955 15519976]
+StyleMap: 0x0040
+FSType: 8
+OS2Version: 4
+OS2_WeightWidthSlopeOnly: 0
+OS2_UseTypoMetrics: 1
+CreationTime: 1409922340
+ModificationTime: 1761645288
+PfmFamily: 17
+TTFWeight: 400
+TTFWidth: 5
+LineGap: 200
+VLineGap: 0
+Panose: 2 0 5 3 0 0 0 0 0 0
+OS2TypoAscent: 806
+OS2TypoAOffset: 0
+OS2TypoDescent: -194
+OS2TypoDOffset: 0
+OS2TypoLinegap: 200
+OS2WinAscent: 3560
+OS2WinAOffset: 0
+OS2WinDescent: 3060
+OS2WinDOffset: 0
+HheadAscent: 806
+HheadAOffset: 0
+HheadDescent: -194
+HheadDOffset: 0
+OS2SubXSize: 650
+OS2SubYSize: 699
+OS2SubXOff: 0
+OS2SubYOff: 140
+OS2SupXSize: 650
+OS2SupYSize: 699
+OS2SupXOff: 0
+OS2SupYOff: 479
+OS2StrikeYSize: 49
+OS2StrikeYPos: 258
+OS2CapHeight: 683
+OS2XHeight: 431
+OS2Vendor: 'PfEd'
+OS2CodePages: 60000093.0dd40000
+OS2UnicodeRanges: a00000ef.4201f9ee.02000000.00000000
+Lookup: 1 0 0 "'ss01' Style Set 1 lookup 0" { "'ss01' Style Set 1 lookup 0 subtable"  "'ss01' Style Set 1 lookup 0-1" ("alt.st") "'ss01' Style Set 1 lookup 0-2" ("alt.sts") } ['ss01' ('DFLT' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > 'math' <'dflt' > ) ]
+Lookup: 1 0 0 "'ss02' Upright integrals" { "'ss02' Upright integrals-1"  } ['ss02' ('DFLT' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > 'math' <'dflt' > ) ]
+Lookup: 1 0 0 "'ss03' Style Set 3 lookup 6" { "'ss03' Style Set 1 lookup 6-1"  } ['ss03' ('DFLT' <'dflt' > 'arab' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > 'math' <'dflt' > ) ]
+Lookup: 1 0 0 "'ss04' Devanagari numbers" { "'ss04' Devanagari numbers-1"  } ['ss04' ('DFLT' <'dflt' > 'arab' <'dflt' > 'deva' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > 'math' <'dflt' > ) ]
+Lookup: 1 0 0 "'ss05' Style Set 5 lookup 8" { "'ss05' Style Set 5 lookup 8-1" ("bb.sc") } ['ss05' ('DFLT' <'dflt' > 'deva' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > 'math' <'dflt' > ) ]
+Lookup: 3 0 0 "'aalt' Access All Alternates in Mathematical Alphanumeric Symbols lookup 0" { "'aalt' Access All Alternates in Mathematical Alphanumeric Symbols lookup 0 subtable"  } ['aalt' ('math' <'dflt' > ) ]
+Lookup: 1 0 0 "'dtls' Dotless Forms in Mathematical Alphanumeric Symbols lookup 1" { "'dtls' Dotless Forms in Mathematical Alphanumeric Symbols lookup 1 subtable"  } ['dtls' ('math' <'dflt' > ) ]
+Lookup: 3 0 0 "'ssty' Math Script Style in Mathematical Alphanumeric Symbols lookup 3" { "'ssty' Math Script Style in Mathematical Alphanumeric Symbols lookup 3 subtable"  "'ssty' Math Script Style in Mathematical Alphanumeric Symbols lookup 3-1"  "'ssty' Math Script Style in Mathematical Alphanumeric Devanagari Symbols lookup 3-1 subtable"  } ['ssty' ('math' <'dflt' > ) ]
+Lookup: 1 0 0 "'cv01' Character Variants 01 lookup 6" { "'cv01' Character Variants 01 lookup 6-1"  } ['cv01' ('DFLT' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > 'math' <'dflt' > ) ]
+Lookup: 258 0 0 "'kern' Horizontal Kerning lookup 0" { "'kern' Horizontal Kerning lookup 0-1" [150,15,2] } ['kern' ('DFLT' <'dflt' > 'deva' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > 'math' <'dflt' > ) ]
+Lookup: 258 0 0 "kernHorizontalKerninglookup0" { "kernHorizontalKerninglookup0 subtable"  } ['kern' ('math' <'dflt' > 'latn' <'dflt' > 'grek' <'dflt' > 'deva' <'dflt' > 'DFLT' <'dflt' > ) ]
+MarkAttachClasses: 1
+DEI: 91125
+LangName: 1033 "" "" "" "" "" "4.0" "" "Please refer to the Copyright section for the font trademark attribution notices."
+MATH:ScriptPercentScaleDown: 70
+MATH:ScriptScriptPercentScaleDown: 50
+MATH:DelimitedSubFormulaMinHeight: 1300
+MATH:DisplayOperatorMinHeight: 1300
+MATH:MathLeading: 154 
+MATH:AxisHeight: 250 
+MATH:AccentBaseHeight: 450 
+MATH:FlattenedAccentBaseHeight: 664 
+MATH:SubscriptShiftDown: 247 
+MATH:SubscriptTopMax: 344 
+MATH:SubscriptBaselineDropMin: 200 
+MATH:SuperscriptShiftUp: 363 
+MATH:SuperscriptShiftUpCramped: 289 
+MATH:SuperscriptBottomMin: 108 
+MATH:SuperscriptBaselineDropMax: 250 
+MATH:SubSuperscriptGapMin: 160 
+MATH:SuperscriptBottomMaxWithSubscript: 344 
+MATH:SpaceAfterScript: 56 
+MATH:UpperLimitGapMin: 200 
+MATH:UpperLimitBaselineRiseMin: 111 
+MATH:LowerLimitGapMin: 167 
+MATH:LowerLimitBaselineDropMin: 600 
+MATH:StackTopShiftUp: 444 
+MATH:StackTopDisplayStyleShiftUp: 677 
+MATH:StackBottomShiftDown: 345 
+MATH:StackBottomDisplayStyleShiftDown: 686 
+MATH:StackGapMin: 120 
+MATH:StackDisplayStyleGapMin: 280 
+MATH:StretchStackTopShiftUp: 111 
+MATH:StretchStackBottomShiftDown: 600 
+MATH:StretchStackGapAboveMin: 200 
+MATH:StretchStackGapBelowMin: 167 
+MATH:FractionNumeratorShiftUp: 394 
+MATH:FractionNumeratorDisplayStyleShiftUp: 677 
+MATH:FractionDenominatorShiftDown: 345 
+MATH:FractionDenominatorDisplayStyleShiftDown: 686 
+MATH:FractionNumeratorGapMin: 48 
+MATH:FractionNumeratorDisplayStyleGapMin: 120 
+MATH:FractionRuleThickness: 48 
+MATH:FractionDenominatorGapMin: 48 
+MATH:FractionDenominatorDisplayStyleGapMin: 120 
+MATH:SkewedFractionHorizontalGap: 350 
+MATH:SkewedFractionVerticalGap: 96 
+MATH:OverbarVerticalGap: 120 
+MATH:OverbarRuleThickness: 48 
+MATH:OverbarExtraAscender: 48 
+MATH:UnderbarVerticalGap: 120 
+MATH:UnderbarRuleThickness: 48 
+MATH:UnderbarExtraDescender: 48 
+MATH:RadicalVerticalGap: 50 
+MATH:RadicalDisplayStyleVerticalGap: 148 
+MATH:RadicalRuleThickness: 48 
+MATH:RadicalExtraAscender: 48 
+MATH:RadicalKernBeforeDegree: 278 
+MATH:RadicalKernAfterDegree: -556 
+MATH:RadicalDegreeBottomRaisePercent: 60
+MATH:MinConnectorOverlap: 20
+Encoding: UnicodeFull
+Compacted: 1
+UnicodeInterp: none
+NameList: AGL For New Fonts
+DisplaySize: -72
+AntiAlias: 1
+FitToEm: 0
+WinInfo: 6900 20 6
+BeginPrivate: 8
+BlueValues 31 [-22 0 431 448 666 666 677 705]
+OtherBlues 11 [-206 -205]
+BlueScale 7 0.04546
+BlueFuzz 1 0
+StdHW 4 [40]
+StdVW 4 [40]
+StemSnapH 25 [22 31 36 40 44 56 61 67]
+StemSnapV 31 [40 46 60 64 69 75 79 83 89 95]
+EndPrivate
+TeXData: 1 0 0 348127 174063 116042 451936 1048576 116042 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
+BeginChars: 1117634 1
+
+StartChar: uni210F
+Encoding: 8463 8463 0
+Width: 576
+GlyphClass: 2
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+103 497 m 2
+ 91 497 80 508 80 520 c 0
+ 80 532 91 543 103 543 c 2
+ 184.366412214 543 l 1
+ 202 613 l 1
+ 205 632 l 1
+ 203 646 180 645 159 645 c 0
+ 141 645 132 650 132 660 c 0
+ 132 675 140 682 155 684 c 0
+ 168 685 241 694 274 694 c 0
+ 287 694 289 688 291 679 c 1
+ 257.795986622 543 l 1
+ 377 543 l 2
+ 389 543 400 532 400 520 c 0
+ 400 508 389 497 377 497 c 2
+ 246.565217391 497 l 1
+ 218 380 l 1
+ 257 423 303 445 356 445 c 0
+ 427 445 473 406 473 335 c 0
+ 473 296 453 223 413 116 c 0
+ 401 85 395 62 395 47 c 0
+ 395 28 402 19 415 19 c 1
+ 512 138 l 1
+ 512 150 527 159 530 159 c 0
+ 541 159 546 154 546 145 c 0
+ 546 132 536 105 517 65 c 0
+ 492 14 457 -11 413 -11 c 0
+ 365 -11 329 26 329 74 c 0
+ 329 89 333 107 342 130 c 0
+ 382 236 402 309 402 350 c 0
+ 402 393 386 415 353 415 c 0
+ 300 415 256 388 220 334 c 0
+ 207 314 199 300 196 293 c 0
+ 189 268 180 231 168 182 c 2
+ 128 18 l 2
+ 121 -1 107 -11 87 -11 c 0
+ 66 -11 55 0 55 21 c 0
+ 55 25 56 32 59 43 c 2
+ 169 482 l 1
+ 172.778625954 497 l 1
+ 103 497 l 2
+EndSplineSet
+EndChar
+EndChars
+EndSplineFont
