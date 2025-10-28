@@ -109,8 +109,6 @@ After generating the `.otf` files, you can install them on your system:
 
 This is a derivative work based on the New Computer Modern fonts. The original fonts are licensed under the GUST Font License (GFL). This modification maintains compatibility with the original license terms.
 
-**Modification Credit**: Uwni, 2025
-
 ## Notes
 
 - Only the U+210F glyph is modified and included in the output fonts
@@ -136,7 +134,3 @@ Contributions are welcome! Feel free to open issues or submit pull requests for:
 - Improved glyph rendering
 - Documentation improvements
 
----
-
-**Created**: 2025  
-**Author**: Uwni
